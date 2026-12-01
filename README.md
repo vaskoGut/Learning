@@ -1230,6 +1230,7 @@ Block scope – accessible only inside {} (for let and const
 52. ### ##event loop
 Javascript is single threated.
 But uses event loop to handle async operations/tasks without blocks.
+console.logs - its synchronouse code. Its neither micro nor macro tasks.
 <img width="252" height="156" alt="image" src="https://github.com/user-attachments/assets/a4454bd6-fa00-4596-a901-8c7401edbea5" />
 diagram represents here that code:
 <img width="637" height="286" alt="image" src="https://github.com/user-attachments/assets/cd70a828-3e6d-4516-86dd-1108ac0d81e4" />
