@@ -5,6 +5,8 @@
 | 2   | [Difference between Narrow AI, generative Ai, Agentic AI](#types-ai)                                     |
 | 3   | [AI Model, local LLM, MCP Server](#ai-model-local-llm-mcp-server)                                     |
 | 4   | [AI Shadowing](#ai-shadowing)                                     |
+| 5   | [Claude code](#claude-code)                                     |
+
 
 1. ### what-is-cursor
 
@@ -27,3 +29,6 @@ MCP (MODEL CONTEXT Protocol) - a way for a model or agent to access data
 
 4. ### ai-shadowing
 Using ai Tools, models, agents for work without required approval.
+
+5. ### claude-code
+Claude Code is an agentic coding tool. It reads your codebase, edits your files, runs commands, and connects to external tools to help you ship faster. You can use it today in your terminal, VS Code, JetBrains, and the Claude Desktop app.
