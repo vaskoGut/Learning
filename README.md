@@ -1247,7 +1247,7 @@ It runs console.log('Second');
 <img width="777" height="766" alt="image" src="https://github.com/user-attachments/assets/3510e1c0-fe6a-4ddd-90d4-29a490c2362d" />
 ***Microtasks macro tasks***:
 <img width="863" height="298" alt="image" src="https://github.com/user-attachments/assets/d5da146a-b918-4c9c-8f87-5f4f9161f8e7" />
-
+All queued microtasks are executed before the next macrotask begins.
 
 
 53. ### ##hoisting
