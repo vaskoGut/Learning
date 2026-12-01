@@ -79,7 +79,7 @@
 | 59   | [How do you handle multiple promises simultaneously??](#multiple-promises)                                     |
 | 60   | [What is desctructing?](#destructing-js)                                     |
 | 61   | [What are template literals?](#template-literals)                                     |
-| 62   | [Execution context and call stack difference?](#execution-contenxt-call-stack)                                     |
+| 62   | [Execution context and call stack difference? What is execution context of green function on the screen?](#execution-contenxt-call-stack)                                     |
 | 63   | [Diff between event bubbling, capturing and delegation?](#event-bubbling-delegation-capturing)                                     |
 | 64   | [Diff between throttle and debounce?](#debounce-throttle-difference)                                     |
 | 65   | [What happens inside Promise.then()](#promise-then-happens)                                     |
@@ -1326,7 +1326,14 @@ Template literals are a special way to create strings in JavaScript using backti
 62. ### ##execution-contenxt-call-stack
 Execution context is the environment in which JavaScript code is executed. It contains variables, functions, scope, and the value of this.
 JavaScript creates a global execution context first, and a new execution context for each function call.
-These contexts are managed using the call stack, which follows LIFO order — when a function is called its context is pushed onto the stack, and when it finishes it’s popped off.
+These contexts are managed using the call stack, which follows LIFO order — when a function is called its context is pushed onto the stack, and when it finishes it’s popped off.#
+
+<img width="1037" height="598" alt="image" src="https://github.com/user-attachments/assets/b1718aaf-cf55-40db-993e-33d16886be8a" />
+<img width="276" height="426" alt="image" src="https://github.com/user-attachments/assets/fae51dc5-89c9-410b-8dbf-2bbee7bbe38a" />
+
+<img width="964" height="444" alt="image" src="https://github.com/user-attachments/assets/f3684064-70e6-45f5-873c-8ef1039d9594" />
+Global Context - like window, alert, fetch. And Local context - everything function has acccess to.
+
 
 63. ### ##event-bubbling-delegation-capturing
 <img width="377" height="63" alt="image" src="https://github.com/user-attachments/assets/fbf7a569-560d-4dc0-affb-ba7fb703151b" />
