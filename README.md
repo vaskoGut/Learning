@@ -69,7 +69,7 @@
 | 48   | [What is result of using Object.keys, Object.values and Object.keys?](#object-methods)                                     |
 | 50   | [Using Closures makes JavaScript consume more... cpu or ram?](#closure-ram-cpu)                                     |
 | 51   | [what is scope in js?](#scope-js)                                     |
-| 52   | [what is event loop? What are microtasks and macrotasks when we speak about event loop?](#event-loop)                                     |
+| 52   | [what is event loop? What are microtasks and macrotasks when we speak about event loop? How call stack is connected to task quee?](#event-loop)                                     |
 | 53   | [what is hoisting? How are hoisted let, var, const? What happens when you access a var variable before it is declared? Do function declaration hoisted? How about function expression and arrow functions?](#hoisting)                                     |
 | 54   | [Javascript datatypes and how they're checked? What for can be used primitive type of data Symbol?](#javascript-datatypes)                                     |
 | 55   | [Difference null and undefined?](#null-undefined-diff)                                     |
@@ -1248,6 +1248,8 @@ It runs console.log('Second');
 ***Microtasks macro tasks***:
 <img width="863" height="298" alt="image" src="https://github.com/user-attachments/assets/d5da146a-b918-4c9c-8f87-5f4f9161f8e7" />
 All queued microtasks are executed before the next macrotask begins.
+
+Callstack is checked contantly. When everything is executed in callstack, taks are taken from task quee.
 
 
 53. ### ##hoisting
