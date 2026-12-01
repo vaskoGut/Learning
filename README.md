@@ -1250,7 +1250,8 @@ It runs console.log('Second');
 All queued microtasks are executed before the next macrotask begins.
 
 Callstack is checked contantly. When everything is executed in callstack, taks are taken from task quee.
-
+1 more illustration of event loop:
+<img width="728" height="470" alt="image" src="https://github.com/user-attachments/assets/92855cad-d013-42f3-b548-920cfdac2677" />
 
 53. ### ##hoisting
 1. ***hoisting*** - process where interpreter appears to move the declaration of functions, variables, classes, or imports to the top of their scope, prior to execution of the code
