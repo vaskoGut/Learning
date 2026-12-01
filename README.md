@@ -68,7 +68,7 @@
 | 47   | [If you have array. You modify that array with map and filter functions. Will array stay Immutable?](#immutable-array)                                     |
 | 48   | [What is result of using Object.keys, Object.values and Object.keys?](#object-methods)                                     |
 | 50   | [Using Closures makes JavaScript consume more... cpu or ram?](#closure-ram-cpu)                                     |
-| 51   | [what is scope in js?](#scope-js)                                     |
+| 51   | [what is scope in js?What is scope chain?](#scope-js)                                     |
 | 52   | [what is event loop? What are microtasks and macrotasks when we speak about event loop? How call stack is connected to task quee?](#event-loop)                                     |
 | 53   | [what is hoisting? How are hoisted let, var, const? What happens when you access a var variable before it is declared? Do function declaration hoisted? How about function expression and arrow functions?](#hoisting)                                     |
 | 54   | [Javascript datatypes and how they're checked? What for can be used primitive type of data Symbol?](#javascript-datatypes)                                     |
@@ -1226,6 +1226,12 @@ Types of scope in JS:
 Global scope – accessible everywhere.
 Function scope – accessible only inside the function.
 Block scope – accessible only inside {} (for let and const
+
+Everything between curly braces is scope in js:
+<img width="809" height="260" alt="image" src="https://github.com/user-attachments/assets/39e47e9e-edac-45ba-82d3-472c8ce56088" />
+***Scope*** chain is all code that is accessible in some point of the code.
+<img width="495" height="565" alt="image" src="https://github.com/user-attachments/assets/46396837-0299-4074-b717-ca60b0e9439e" />
+
 
 52. ### ##event loop
 Javascript is single threated.
