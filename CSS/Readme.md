@@ -11,6 +11,7 @@
 | 8   | [Grid, flex difference](#grid-vs-flexbox)                                                                                                |
 | 9   | [Grid properties explanation](#grid-properties)                                                                                                |
 | 10   | [Grid fr meaning](#grid-fr)                                                                                                |
+| 11   | [focus withing and focus visible difference](#focus-withing)                                                                                                |
 
 1. ### cumulative-layout-shift
 CLS most often occurs when dynamically loaded elements don’t have a predefined size.  
@@ -113,4 +114,8 @@ grid-area: assigns an element to a named area.
 
 10. ### grid-fr
 <img width="857" height="414" alt="image" src="https://github.com/user-attachments/assets/28b54ce7-e8c1-4079-84ee-e866d12aad08" />
+
+11. ### focus-withing
+<img width="679" height="780" alt="image" src="https://github.com/user-attachments/assets/6e7c4b47-e07a-4c9b-b229-72fc90069b38" />
+
 
